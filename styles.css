@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f3f3f3;
+  padding: 20px;
+}
+
+h1 {
+  color: #0a0;
+}
+
+#stats {
+  background: white;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 15px;
+  margin: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+form input, form button {
+  padding: 10px;
+  margin: 5px;
+}
